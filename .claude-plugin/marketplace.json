@@ -1,0 +1,12 @@
+{
+  "name": "effort-advisor",
+  "owner": { "name": "moak84" },
+  "description": "effort-advisor, a Claude Code mod: judges whether the session's effort level fits the work and offers to change it with one press.",
+  "plugins": [
+    {
+      "name": "effort-advisor",
+      "source": "./",
+      "description": "On the first brief of a session, judges whether the current effort level fits the work and offers to change it with one press."
+    }
+  ]
+}

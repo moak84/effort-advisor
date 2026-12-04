@@ -1,0 +1,9 @@
+{
+  "name": "effort-advisor",
+  "version": "0.2.0",
+  "description": "On the first brief of a session, judges whether the current effort level fits the work and offers to change it with one press.",
+  "license": "MIT",
+  "author": { "name": "moak84", "url": "https://github.com/moak84" },
+  "repository": "https://github.com/moak84/effort-advisor",
+  "types": "./types/index.d.ts"
+}
